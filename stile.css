@@ -1,0 +1,68 @@
+/* Lista spesa: pagine di supporto e privacy. Colori da sorgenti/src/ui.js (LIGHT/DARK), carattere locale (licenza OFL). */
+@font-face { font-family: "Lora"; src: url("caratteri/Lora-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  --basilico: #23613f;
+  --fondo: #fbf4e4;
+  --superficie: #fffcf5;
+  --testo: #1e2b22;
+  --testo-tenue: #5b675e;
+  --bordo: #e6dac2;
+  --foglia: #ddebdb;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --basilico: #7cc495;
+    --fondo: #111915;
+    --superficie: #1a241e;
+    --testo: #f3ecdd;
+    --testo-tenue: #a7b2a9;
+    --bordo: #2b372f;
+    --foglia: #203a2b;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--testo);
+  font: 400 1.125rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+
+.logotipo { display: flex; align-items: center; gap: .75rem; text-decoration: none; color: var(--testo); }
+.logotipo img { width: 3rem; height: 3rem; border-radius: .75rem; }
+.logotipo span { font: 600 2rem/1 "Lora", Georgia, serif; }
+
+h1, h2, h3 { font-family: "Lora", Georgia, serif; font-weight: 600; line-height: 1.2; }
+h1 { font-size: 2rem; margin: 2.25rem 0 .5rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 .5rem; }
+h3 { font-size: 1.15rem; margin: 1.5rem 0 .35rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+a { color: var(--basilico); text-underline-offset: .15em; }
+strong { font-weight: 700; }
+
+.sottotitolo { color: var(--testo-tenue); margin-top: 0; }
+.riquadro {
+  background: var(--superficie);
+  border: 1px solid var(--bordo);
+  border-radius: 1rem;
+  padding: 1.25rem 1.25rem .25rem;
+  margin: 1.5rem 0;
+}
+.riquadro > :first-child { margin-top: 0; }
+.evidenza { background: var(--foglia); border-color: transparent; }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--bordo);
+  color: var(--testo-tenue);
+  font-size: 1rem;
+}
+footer a { margin-right: 1rem; }
