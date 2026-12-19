@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lista spesa – Privacy</title>
-  <meta name="description" content="Informativa sulla privacy dell'app Lista spesa: non raccoglie dati personali.">
+  <meta name="description" content="Informativa sulla privacy dell'app Lista spesa: liste sul telefono, condivisione cifrata, account facoltativo.">
   <link rel="icon" href="marchio.png" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="stile.css">
@@ -20,13 +20,13 @@
   <p class="sottotitolo">Ultimo aggiornamento: 19 dicembre 2026</p>
 
   <div class="riquadro evidenza">
-    <p><strong>In breve:</strong> Lista spesa non raccoglie dati personali. Non ha account, pubblicità, statistiche né tracciamento, e non invia nulla a server. Le tue liste restano sul tuo iPhone.</p>
+    <p><strong>In breve:</strong> senza account e senza liste condivise, Lista spesa non invia nulla: le liste restano sul tuo iPhone. Se condividi una lista, il suo contenuto viene cifrato sul telefono e nemmeno noi possiamo leggerlo. Se crei un account (facoltativo), salviamo la tua email e i tuoi dati per fartili ritrovare su un altro iPhone. Niente pubblicità, statistiche o tracciamento.</p>
   </div>
 
   <h2>Chi è il titolare</h2>
-  <p>L'app Lista spesa è pubblicata da Tatiana Pali. Per qualsiasi domanda sulla privacy scrivi a <a href="mailto:app.artevr@gmail.com">app.artevr@gmail.com</a>.</p>
+  <p>L'app Lista spesa è pubblicata da Tatiana Pali, titolare del trattamento dei dati. Per qualsiasi domanda sulla privacy scrivi a <a href="mailto:app.artevr@gmail.com">app.artevr@gmail.com</a>.</p>
 
-  <h2>Quali dati usa l'app</h2>
+  <h2>Senza account: i dati restano sul telefono</h2>
   <p>Per funzionare Lista spesa salva nella memoria del telefono:</p>
   <ul>
     <li>le liste, con articoli, quantità, preferiti e articoli già comprati;</li>
@@ -34,28 +34,59 @@
     <li>gli ultimi prezzi al kg, al litro o al pezzo che hai scritto, per riproporteli;</li>
     <li>le preferenze, come lo sfondo.</li>
   </ul>
-  <p>Questi dati non lasciano il dispositivo, non sono collegati alla tua identità e non sono accessibili a noi né ad altri. Se elimini l'app, vengono cancellati.</p>
+  <p>Finché non condividi una lista in tempo reale e non crei un account, questi dati non lasciano il dispositivo. Se elimini l'app, vengono cancellati.</p>
 
-  <h2>Condivisione e appunti</h2>
-  <p>Quando condividi una lista, l'app prepara un messaggio e lo passa all'app che scegli tu (WhatsApp, Mail o altre). Da lì in poi il messaggio segue le regole sulla privacy di quell'app. Lista spesa legge gli appunti solo quando tocchi «Incolla dagli appunti» per importare una lista.</p>
-  <p>Il messaggio condiviso e il codice QR contengono anche il link alla versione web dell'app, ospitata su claude.ai. Se lo apri, valgono le regole sulla privacy di quel sito.</p>
+  <h2>Liste condivise in tempo reale</h2>
+  <p>Quando scegli «Condividi in tempo reale», la lista viene salvata sul servizio Firebase di Google, in un centro dati nell'Unione europea (Milano), così le modifiche arrivano subito agli altri telefoni. In particolare:</p>
+  <ul>
+    <li><strong>Nome della lista e articoli sono cifrati end-to-end</strong> sul telefono prima di partire. La chiave sta solo nel link d'invito e nel portachiavi degli iPhone che lo hanno aperto: né noi né Google possiamo leggere il contenuto.</li>
+    <li>Per sapere chi può entrare, il servizio conserva un <strong>identificativo casuale</strong> per ogni telefono o account membro, la data di ingresso e un codice d'invito. Non serve un account e non chiediamo nome, email o numero di telefono.</li>
+    <li>La lista resta sul server finché chi l'ha creata non smette di condividerla o non elimina il proprio account. Ogni membro può uscire quando vuole; a ciascuno resta la propria copia sul telefono.</li>
+  </ul>
+  <p>Chi riceve il link d'invito può entrare nella lista: mandalo solo a persone di cui ti fidi. Da «Crea un nuovo link» puoi rendere inutilizzabili i link mandati prima.</p>
+
+  <h2>Account (facoltativo)</h2>
+  <p>Con un account le tue liste, le categorie e lo storico degli articoli (con gli ultimi prezzi) vengono salvati su Firebase e li ritrovi su un altro iPhone. Per l'account trattiamo:</p>
+  <ul>
+    <li>l'<strong>indirizzo email</strong>, usato per accedere e per le email di servizio (conferma dell'indirizzo, nuova password): niente newsletter né pubblicità;</li>
+    <li>la <strong>password</strong>, che non vediamo: Firebase la conserva solo in forma cifrata e irreversibile (hash);</li>
+    <li>un <strong>identificativo</strong> dell'account e le date di creazione e ultimo accesso;</li>
+    <li>le <strong>liste non condivise, le categorie e lo storico</strong>. Questi dati non sono cifrati end-to-end: sono protetti da regole di accesso che li rendono leggibili solo dal tuo account. Google li conserva per nostro conto, e noi li consultiamo solo se ce lo chiedi per assistenza o se lo impone la legge.</li>
+  </ul>
+  <p>Le liste condivise non vengono copiate nell'archivio dell'account: su un altro iPhone si ritrovano aprendo il loro link d'invito.</p>
+  <p>Base giuridica: il trattamento serve a fornirti il servizio che hai chiesto (articolo 6, paragrafo 1, lettera b del GDPR). I dati restano finché non elimini l'account.</p>
+
+  <h2>Chi tratta i dati per nostro conto</h2>
+  <p>Il servizio Firebase è fornito da Google Ireland Limited, che tratta i dati come responsabile del trattamento secondo i suoi <a href="https://firebase.google.com/terms/data-processing-terms">termini sul trattamento dei dati</a>. Il database delle liste è nell'Unione europea. La gestione degli accessi (email e identificativi) può avvenire anche negli Stati Uniti presso Google LLC, con le garanzie previste dal GDPR: il quadro UE-USA per la protezione dei dati (Data Privacy Framework) e le clausole contrattuali standard della Commissione europea. Google, come ogni servizio online, riceve anche l'indirizzo IP del telefono quando l'app si collega.</p>
+
+  <h2>Appunti e condivisione per messaggio</h2>
+  <p>Quando condividi una lista per messaggio, l'app prepara il testo e lo passa all'app che scegli tu (WhatsApp, Mail o altre). Da lì in poi il messaggio segue le regole sulla privacy di quell'app. Lista spesa legge gli appunti solo quando tocchi «Incolla dagli appunti» per importare una lista.</p>
+  <p>Il messaggio condiviso e il codice QR contengono anche il link alla versione web dell'app, ospitata su claude.ai. Se lo apri, valgono le regole sulla privacy di quel sito. I link d'invito passano da una pagina di questo sito, ospitato da GitHub Pages: il codice dell'invito sta dopo il simbolo # e non viene inviato al sito.</p>
 
   <h2>Cosa non facciamo</h2>
   <ul>
-    <li>Non chiediamo di creare un account.</li>
+    <li>Non chiediamo di creare un account per usare l'app o le liste condivise.</li>
     <li>Non usiamo strumenti di analisi, pubblicità o tracciamento.</li>
     <li>Non accediamo a posizione, contatti, foto, fotocamera o microfono.</li>
-    <li>Non vendiamo né condividiamo dati con terzi.</li>
+    <li>Non vendiamo i dati e non li condividiamo con nessuno oltre a chi li tratta per nostro conto (Google).</li>
   </ul>
 
   <h2>Apple</h2>
   <p>Apple gestisce il download dall'App Store e gli eventuali rapporti sugli arresti anomali secondo la propria informativa sulla privacy. Chi sviluppa l'app riceve questi rapporti solo se hai scelto di condividerli con gli sviluppatori nelle impostazioni di iOS, e sono anonimi.</p>
 
   <h2>Minori</h2>
-  <p>Lista spesa è adatta a tutte le età. Non raccoglie dati di nessuno, quindi neanche dei minori.</p>
+  <p>Lista spesa è adatta a tutte le età. L'account è facoltativo; per creare un account, chi ha meno di 14 anni ha bisogno del consenso di un genitore.</p>
 
-  <h2>I tuoi diritti</h2>
-  <p>Il Regolamento europeo sulla protezione dei dati (GDPR) ti dà il diritto di accedere ai tuoi dati, correggerli e cancellarli. Dato che non li raccogliamo, non ne conserviamo nessuno: i dati dell'app sono solo sul tuo dispositivo e li cancelli eliminando l'app. Per qualsiasi domanda puoi scriverci, e puoi rivolgerti al Garante per la protezione dei dati personali.</p>
+  <h2>I tuoi diritti e come cancellare i dati</h2>
+  <p>Il GDPR ti dà il diritto di accedere ai tuoi dati, correggerli, cancellarli, riceverne una copia, limitarne il trattamento e opporti. Puoi farlo direttamente dall'app, nel menu della lista, in <strong>Account</strong>:</p>
+  <ul>
+    <li><strong>Scarica una copia dei miei dati</strong>: tutte le liste, le categorie e lo storico in formato leggibile;</li>
+    <li><strong>Elimina account</strong>: cancella l'account e tutto quello che è salvato sul server, chiude le liste condivise che hai creato e ti fa uscire dalle altre. Google completa la cancellazione dalle sue copie di sicurezza nei tempi tecnici previsti dai suoi termini.</li>
+  </ul>
+  <p>Per uscire da una lista condivisa usa «Esci dalla lista condivisa» nel suo menu. Per qualsiasi altra richiesta scrivici. Hai anche il diritto di presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
+
+  <h2>Sicurezza</h2>
+  <p>I collegamenti al server sono cifrati (HTTPS). Le chiavi delle liste condivise stanno nel portachiavi di iOS. La password dell'account non la conosciamo: Firebase ne conserva solo un'impronta irreversibile. Se la dimentichi, puoi sceglierne una nuova dall'app con «Password dimenticata?». Se dovessimo scoprire una violazione dei dati, avviseremo il Garante e, quando la legge lo richiede, le persone coinvolte.</p>
 
   <h2>Modifiche</h2>
   <p>Se l'app cambierà il modo in cui tratta i dati, aggiorneremo questa pagina e la data in alto prima che la modifica arrivi nell'app.</p>
